@@ -5,12 +5,22 @@ build/
 dist/
 wheels/
 *.egg-info
+*.egg
+.eggs/
+*.so
 
 # Virtual environments
-.venv
+.venv/
+venv/
+.env
+.env.*
 
-# MLflow
+# MLflow (local tracking / artifacts — do not commit)
 mlruns/
 mlartifacts/
 mlflow.db
 *.db-journal
+*.skops
+
+# OS / editor
+.DS_Store
